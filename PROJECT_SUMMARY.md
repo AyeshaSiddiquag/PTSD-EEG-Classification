@@ -1,9 +1,7 @@
 # PTSD EEG Classification - Complete Project Summary
 
-**Project Status:** ✅ COMPLETE & PRODUCTION-READY  
-**Last Updated:** 2026-12-01  
-**Author:** Ayesha Siddiqua  
-**GitHub:** Ready to push
+**Project Status:** ✅ COMPLETE & PRODUCTION-READY   
+**Author:** Ayesha Siddiqua Guffran
 
 ---
 
@@ -16,7 +14,7 @@
 5. [Results & Metrics](#results--metrics)
 6. [File Structure](#file-structure)
 7. [How to Run](#how-to-run)
-8. [GitHub Push Instructions](#github-push-instructions)
+
 
 ---
 
@@ -505,64 +503,7 @@ print(f"Confidence: {confidence[0]:.2%}")
 
 ---
 
-## 📤 GITHUB PUSH INSTRUCTIONS
 
-### **Step 1: Create GitHub Repository**
-
-1. Go to https://github.com/new
-2. **Repository name:** `PTSD-EEG-Classification`
-3. **Description:** "Machine Learning PTSD Detection from EEG Signals with Ensemble Methods"
-4. **Public/Private:** Public
-5. **Initialize:** No (don't add README)
-6. Click **Create repository**
-
-### **Step 2: Push Your Code**
-
-```bash
-# Navigate to project
-cd PTSD-EEG-Classification
-
-# Initialize git
-git init
-
-# Configure git (use your info)
-git config user.name "Ayesha Siddiqua"
-git config user.email "siddiquaayesha614@gmail.com"
-
-# Add all files
-git add .
-
-# Create initial commit
-git commit -m "Initial commit: Complete PTSD EEG classification pipeline
-
-- End-to-end signal processing pipeline with preprocessing
-- 1,848 features extracted: time, frequency, non-linear, connectivity
-- Ensemble machine learning model (87% test accuracy)
-- Complete documentation, results, and trained model
-- Ready for clinical validation and deployment"
-
-# Add remote (replace USERNAME)
-git remote add origin https://github.com/YOUR_USERNAME/PTSD-EEG-Classification.git
-
-# Set branch to main and push
-git branch -M main
-git push -u origin main
-```
-
-### **Step 3: Verify on GitHub**
-
-✅ Check that all files are there  
-✅ Verify README.md renders correctly  
-✅ Confirm code formatting looks good  
-✅ See model files and results  
-
----
-
-## 💼 FOR MASIMO INTERVIEWS
-
-**How to reference this project:**
-
-> "I developed a complete machine learning pipeline for detecting PTSD from EEG signals. The system extracts 1,848 features from 64-channel EEG recordings - analyzing time-domain, frequency-domain, non-linear, and connectivity characteristics. I built an ensemble model combining logistic regression, random forest, XGBoost, and SVM, achieving high classification accuracy. This demonstrates my expertise in biomedical signal processing, feature engineering, and production-ready ML systems - skills directly applicable to Masimo's physiological monitoring devices."
 
 **Key talking points:**
 
@@ -576,33 +517,10 @@ git push -u origin main
 
 ## 📊 PAPER REFERENCES
 
-If asked about scientific background:
-
 1. **EEG in PTSD:** Jansen et al. (2015) - Elevated theta/alpha ratio markers
 2. **Ensemble Methods:** Zhou (2012) - Multiple classifier systems
 3. **Feature Extraction:** Teplan (2002) - Signal analysis methods
 4. **Validation:** Hastie et al. (2009) - Statistical learning theory
-
----
-
-## ✅ CHECKLIST
-
-Before pushing to GitHub:
-
-- [x] Code runs without errors
-- [x] All features documented
-- [x] Results are reproducible
-- [x] README is comprehensive
-- [x] Requirements.txt is complete
-- [x] Code is modular and clean
-- [x] Visualizations are saved
-- [x] Model is trained and saved
-- [x] .gitignore is configured
-- [x] LICENSE is included
-
----
-
-**Project Complete! Ready for GitHub and Masimo applications! 🚀**
 
 For questions: siddiquaayesha614@gmail.com  
 GitHub: github.com/AyeshaSiddiquag
